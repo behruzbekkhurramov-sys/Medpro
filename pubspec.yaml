@@ -11,6 +11,11 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  supabase_flutter: ^2.8.0
+  model_viewer_plus: ^1.8.1
+  webview_flutter: ^4.8.0
+  webview_flutter_web: ^0.2.3
+        
 
 dev_dependencies:
   flutter_test:
